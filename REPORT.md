@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 
 Mã số: 2A202603210
-Link fork GitHub: https://github.com/nminnnnn/K5-L2L3-Lab-Day18-NguyenNhatMinh-2A202603210-DomainGap-Augmentation
+Link fork GitHub: https://github.com/nminnnnn/K5-L2-Lab-Day18-NguyenNhatMinh-2A202603210-DomainGap-Augmentation
 Nơi train và thiết bị (CPU/GPU): Windows local, NVIDIA GeForce RTX 3050 Laptop GPU (4 GB), Ultralytics 8.4.214.
 
 ## 1. Dữ liệu và rà nhãn
@@ -40,7 +40,7 @@ Tập train thật chỉ có 13 box người. Để bổ sung ví dụ cho lớp
 
 ## 4. Kết quả và kết luận
 
-| Thử nghiệm | Thật+Synth+Aug | Bước | imgsz | freeze | AP50 thật | car | person | Recall | Precision | AP50 synth |
+| Thử nghiệm | Thật+Synth+Aug | Bước mục tiêu | imgsz | freeze | AP50 thật | car | person | Recall | Precision | AP50 synth |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | real_only | 30+0+0 | 400 | 480 | 10 | 48.5 | 62.2 | 34.8 | 53.0 | 75.5 | 74.3 |
 | synth_only | 0+448+0 | 400 | 480 | 10 | 30.1 | 41.7 | 18.4 | 26.9 | 81.8 | 97.0 |
@@ -50,4 +50,4 @@ Tập train thật chỉ có 13 box người. Để bổ sung ví dụ cho lớp
 | mix60 | 30+60+0 | 400 | 480 | 10 | 54.6 | 60.1 | 49.1 | 50.7 | 77.3 | 100.0 |
 | mix60_flip | 30+60+0 | 400 | 480 | 10 | 49.1 | 68.1 | 30.2 | 53.0 | 73.2 | 100.0 |
 
-Chọn **mix120_640**. Trên 24 ảnh thật, cấu hình này đạt 68.3 AP50, cao hơn `real_only` **19.8 điểm**. Mức tăng lớn hơn ở người (+28.1) so với xe (+11.5). Tập so sánh chỉ có 28 box người và đã được dùng để chọn trong bảy cấu hình. Cả bảy lượt cũng chỉ chạy với seed 0. Vì vậy mức tăng đo được có thể thay đổi khi đổi cảnh, đổi seed hoặc đánh giá trên tập riêng của Coach.
+Chọn **mix120_640**. Trên 24 ảnh thật, cấu hình này đạt 68.3 AP50, cao hơn `real_only` **19.8 điểm**. Mức tăng lớn hơn ở người (+28.1) so với xe (+11.5). Theo rubric, mốc đủ 5 điểm là tăng ít nhất 15 điểm AP50 so với `real_only` trên tập chấm riêng của Coach, nếu Coach áp dụng tiêu chí này. Tập so sánh công khai chỉ có 28 box người và đã được dùng để chọn trong bảy cấu hình. Cả bảy lượt cũng chỉ chạy với seed 0. Vì vậy mức tăng đo được có thể thay đổi khi đổi cảnh, đổi seed hoặc đánh giá trên tập riêng của Coach.
