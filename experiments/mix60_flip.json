@@ -1,0 +1,16 @@
+{
+  "note": "Horizontal flips may improve recognition across both sides of the road.",
+  "real": 1,
+  "synth": {
+    "count": 60,
+    "night": 0,
+    "min_person": 1
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

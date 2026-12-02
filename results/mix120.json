@@ -1,0 +1,81 @@
+{
+  "name": "mix120",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Daylight scenes with pedestrians may improve real pedestrian detection.",
+    "real": 1,
+    "synth": {
+      "count": 120,
+      "night": 0,
+      "min_person": 1
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 120,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 132,
+  "labels": "422889fd6ace",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 12,
+        "fp": 7,
+        "ap50": 48.4,
+        "recall": 42.9,
+        "precision": 63.2
+      },
+      "car": {
+        "support": 106,
+        "tp": 68,
+        "fp": 18,
+        "ap50": 68.9,
+        "recall": 64.2,
+        "precision": 79.1
+      },
+      "all": {
+        "support": 134,
+        "tp": 80,
+        "fp": 25,
+        "ap50": 58.7,
+        "recall": 59.7,
+        "precision": 76.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 95.4,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 97.7,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

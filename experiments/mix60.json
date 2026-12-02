@@ -1,0 +1,14 @@
+{
+  "note": "Reducing simulation exposure may preserve recognition of real cars.",
+  "real": 1,
+  "synth": {
+    "count": 60,
+    "night": 0,
+    "min_person": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

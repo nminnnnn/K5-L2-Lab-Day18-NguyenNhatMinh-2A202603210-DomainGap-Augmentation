@@ -1,0 +1,83 @@
+{
+  "name": "mix60_flip",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Horizontal flips may improve recognition across both sides of the road.",
+    "real": 1,
+    "synth": {
+      "count": 60,
+      "night": 0,
+      "min_person": 1
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 60,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 128,
+  "labels": "422889fd6ace",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 6,
+        "fp": 9,
+        "ap50": 30.2,
+        "recall": 21.4,
+        "precision": 40.0
+      },
+      "car": {
+        "support": 106,
+        "tp": 65,
+        "fp": 17,
+        "ap50": 68.1,
+        "recall": 61.3,
+        "precision": 79.3
+      },
+      "all": {
+        "support": 134,
+        "tp": 71,
+        "fp": 26,
+        "ap50": 49.1,
+        "recall": 53.0,
+        "precision": 73.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

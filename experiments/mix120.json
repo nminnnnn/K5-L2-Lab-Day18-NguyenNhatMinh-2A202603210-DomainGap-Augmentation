@@ -1,0 +1,14 @@
+{
+  "note": "Daylight scenes with pedestrians may improve real pedestrian detection.",
+  "real": 1,
+  "synth": {
+    "count": 120,
+    "night": 0,
+    "min_person": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

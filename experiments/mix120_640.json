@@ -1,0 +1,14 @@
+{
+  "note": "A larger input may preserve small pedestrian and car features on real streets.",
+  "real": 1,
+  "synth": {
+    "count": 120,
+    "night": 0,
+    "min_person": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}
